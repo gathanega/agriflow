@@ -1,0 +1,17 @@
+# Salin ke config.yaml lalu isi. config.yaml dibaca app.py saat start.
+supabase:
+  url: "https://ISI_PROJECT_REF.supabase.co"
+  service_key: "ISI_SERVICE_ROLE_KEY"   # hanya di server, JANGAN taruh di website
+
+api_key: "GANTI_DENGAN_KUNCI_RAHASIA"   # harus sama dengan API_KEY di firmware ESP32-C6
+cors_origins: ["*"]                     # ganti dengan domain dashboard bila sudah live
+offline_after_seconds: 20               # perangkat dianggap offline bila tak kirim data selama ini
+log_interval_seconds: 60                # simpan riwayat ke Supabase tiap N detik per perangkat
+
+# Daftar perangkat terdaftar (tampil offline sampai pertama kali kirim data).
+# Perangkat baru yang belum terdaftar tetap diterima dan otomatis muncul.
+devices:
+  - {id: "AGR-01", name: "Kebun Tomat",       loc: "Blok A"}
+  - {id: "AGR-02", name: "Kebun Cabai",       loc: "Blok B"}
+  - {id: "AGR-03", name: "Greenhouse Melon",  loc: "Blok C"}
+  - {id: "AGR-04", name: "Kebun Selada",      loc: "Blok D"}
